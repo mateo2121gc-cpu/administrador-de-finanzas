@@ -10,6 +10,14 @@ class GastosController{
         )
               
      }
+
+
+     static async crearGatos(req,res){
+        const { monto,fecha,id_categoria} = req.body
+        const nuevoGasto = await modelo.crearGastos({monto,fecha,id_categoria})
+            return res.json(nuevoGasto  )
+
+     }
 }
 
 

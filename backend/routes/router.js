@@ -8,6 +8,6 @@ const router = express.Router()
 
 
  router.get("/gastos",controlador.obtenerGastos)
-router.get("/categorias",controlador1.obtenerCategorias)
+router.post("/gastos",controlador.crearGatos )
+ router.get("/categorias",controlador1.obtenerCategorias)
  module.exports = router
-

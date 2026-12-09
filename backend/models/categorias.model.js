@@ -8,7 +8,7 @@ class CategoriasModel{
        console.log(resultadoDatos)
        return resultadoDatos
     }
-
+    
 
 
 }
